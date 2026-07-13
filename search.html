@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Box with Icon</title>
+  <link rel="stylesheet" href="styles.css"> <!-- CSS file ka link -->
+  <style>
+    .search-container {
+  position: relative;
+  display: inline-block;
+}
+
+.search-box {
+  padding: 8px 30px 8px 10px; /* padding ke anusar icon ke liye jagah chhodi jati hai */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+}
+
+.search-icon img {
+  width: 20px;
+  height: 20px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="search-container">
+    <input type="text" class="search-box" placeholder="Search...">
+    <div class="search-icon">
+      <img src="search-icon.png" alt="Search Icon">
+    </div>
+  </div>
+</body>
+</html>
